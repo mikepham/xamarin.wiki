@@ -1,7 +1,7 @@
 # Material Design for the People!
 
 ## Project Goal
-The goal of the project is to bring native [Material Design](https://www.google.com/design/spec/material-design/introduction.html) elements to Xamarin.Forms on Android. As such, new widgets will be created where appropriate along with replacing existing widgets with their AppCompat counterparts. We want to strive for the following tenents:
+The goal of the project is to bring native [Material Design](https://www.google.com/design/spec/material-design/introduction.html) elements to Xamarin.Forms on Android. As such, new widgets will be created where appropriate along with replacing existing widgets with their AppCompat counterparts. We want to strive for the following tenets:
 
 - Everything should be a drop-in replacement with a minimal amount of code setup as possible. If additional configuration is needed, it should be debated before implementing it.
 - We want to re-use existing Xamarin.Forms infrastructure where possible. In other words, a Button should still be a normal Xamarin.Forms Button in XAML, but rendered with an AppCompatButton behind the scenes. Note that behaviors should not change. A MasterDetailPage should still act the same even with the new look and feel.
