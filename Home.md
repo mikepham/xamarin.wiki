@@ -1,4 +1,4 @@
-# Xamarin.Forms Libraries
+# Material Design for the People!
 
 ## Project Goal
 The goal of the project is to bring native [Material Design](https://www.google.com/design/spec/material-design/introduction.html) elements to Xamarin.Forms on Android. As such, new widgets will be created where appropriate along with replacing existing widgets with their AppCompat counterparts. We want to strive for the following tenents:
